@@ -1,0 +1,117 @@
+/* css/about.css */
+.about {
+    padding: 100px 10%;
+    background-color: #121212;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+/* Bagian Gambar */
+.about-image {
+    flex: 1;
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 20px 20px 0px rgba(26, 77, 110, 0.2);
+    /* Aksen kotak di belakang gambar */
+}
+
+/* Bagian Teks */
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    color: #ffffff;
+    position: relative;
+    display: inline-block;
+}
+
+.about-text h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background-color: #1a4d6e;
+}
+
+.selling-points {
+    list-style: none;
+    padding: 0;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.selling-points li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 1.1rem;
+    color: #d1d1d1;
+    transition: transform 0.3s ease;
+}
+
+.selling-points li:hover {
+    transform: translateX(10px);
+    color: #ffffff;
+}
+
+/* Icon Bulat dari Sketsa */
+.dot {
+    width: 45px;
+    height: 45px;
+    border: 2px solid #1a4d6e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+    background: rgba(26, 77, 110, 0.1);
+}
+
+.dot::before {
+    content: '✓';
+    color: #1a4d6e;
+    font-weight: bold;
+}
+
+/* Responsif */
+@media (max-width: 992px) {
+    .about-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-text h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .selling-points li {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,83 @@
+/* css/navbar.css */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    position: fixed;
+    /* Tetap di atas saat di-scroll */
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    transition: all 0.4s ease;
+    background: rgba(18, 18, 18, 0.8);
+    backdrop-filter: blur(10px);
+    /* Efek blur transparan */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #ffffff;
+}
+
+/* Link Aktif/Highlight */
+.nav-links li a.active {
+    color: #3498db;
+}
+
+/* Button Order di Navbar */
+.btn-order {
+    border: 1.5px solid #1a4d6e !important;
+    color: #ffffff !important;
+    padding: 8px 25px !important;
+    border-radius: 4px;
+    transition: all 0.3s ease !important;
+    background: transparent;
+}
+
+.btn-order:hover {
+    background: #1a4d6e !important;
+    box-shadow: 0 0 15px rgba(26, 77, 110, 0.4);
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links li:not(:last-child) {
+        display: none;
+        /* Sembunyikan link biasa di mobile, tampilkan hanya tombol Order */
+    }
+}

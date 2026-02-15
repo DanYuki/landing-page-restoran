@@ -1,0 +1,86 @@
+/* css/footer.css */
+.footer {
+    padding: 80px 10%;
+    background-color: #0a0a0a;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    border-top: 1px solid rgba(26, 77, 110, 0.3);
+}
+
+.footer-info {
+    flex: 1;
+}
+
+.footer-info h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.footer-info p {
+    color: #a0a0a0;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 400px;
+}
+
+.contact-details {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-details li {
+    color: #ffffff;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-map {
+    flex: 1.2;
+    height: 350px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+}
+
+.footer-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    filter: grayscale(1) invert(0.9) contrast(1.2);
+    /* Membuat Maps berwarna gelap agar senada dengan tema */
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    padding: 20px 10%;
+    background-color: #050505;
+    text-align: center;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+/* Responsif */
+@media (max-width: 992px) {
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-info p {
+        margin: 0 auto 30px;
+    }
+
+    .contact-details li {
+        justify-content: center;
+    }
+
+    .footer-map {
+        width: 100%;
+    }
+}
